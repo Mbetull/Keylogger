@@ -145,4 +145,4 @@ If these keys are not available or do not work in your environment, use `Ctrl+C`
 
 ## License
 
-This repository does not include a formal license file. If you want, I can add a simple `LICENSE` section next.
+This project is released under the MIT License — see [LICENSE](LICENSE) for details.
